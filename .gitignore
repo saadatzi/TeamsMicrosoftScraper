@@ -1,0 +1,9 @@
+# Folders
+.teams-export-temp/
+node_modules/
+
+# HTML files in the main folder
+*.html
+
+# JSON files in the main folder
+*.json
